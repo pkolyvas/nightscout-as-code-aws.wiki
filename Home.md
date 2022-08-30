@@ -6,13 +6,31 @@ Jump to:
 
 # Guide: Getting started with AWS
 
+## Running Nightscout on AWS: What you should know
+
+Running any web service publicly comes with some requirements and responsibilities; it can also open you up to a host of issues related to cost and security.
+
+AWS is, in our opinion, a good starting point because it's relatively reliable and well understood. Also the configurations that form this project include sane defaults that should minimize security risks. Additionally, because all the code used to run Nightscout on AWS is public, it makes it easier to audit, modify and update over time. 
+
+It might seem daunting at first but there really are just a few pieces of the puzzle that fit together:
+
+- GitHub: where you store the code and configuration that defines, or more appropriately *describes*, how your Nightscout is 
+
 
 **Using these as I plan out the writing**
 Steps:
 - Sign up for a Github Account
 - Fork the Terraform-only version of this project
 - Sign up for an AWS account
-- Register a domain name with AWS
+- ### Register a domain name with AWS   
+  `Route 53` is the AWS domain management service. We're going to use it to register a domain. It will cost between $10-$50 year depending on which domain you pick. Amazon (AWS) offers `.link` domains for about $5 a year. 
+  - Steps in images:
+    - When you're logged into the AWS Console, type `Route 53` in the search bar at the top and select the `Route 53` service from the results. 
+    - <img width="75%" alt="Screen Shot 2022-08-30 at 12 57 52 PM" src="https://user-images.githubusercontent.com/43178667/187486516-18f4f480-eb60-46e7-9597-1ff4c92a28f3.png">
+- **NB** Amazon claims it can take up to three days to register a domain. Our experience is that registration with `.link` domains takes... [to fill in] ... on average. 
+- You'll receive a few emails from Amazon once you complete this process. You will need to verify/validate the email address you used when you filled out the Registrant Information form when you were completing the domain name registration process earlier. Simply the click on the link in the email you receive to verify your address.
+
+
 - Retrieve AWS credentials (Secret Access Key)
 - Sign up for Terraform Cloud
 - Create an organization, workspace and connect to Github
