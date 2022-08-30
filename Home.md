@@ -19,19 +19,26 @@ It might seem daunting at first but there really are just a few pieces of the pu
 
 **Using these as I plan out the writing**
 Steps:
-- Sign up for a Github Account
-- Fork the Terraform-only version of this project
-- Sign up for an AWS account
-- ### Register a domain name with AWS   
-  `Route 53` is the AWS domain management service. We're going to use it to register a domain. It will cost between $10-$50 year depending on which domain you pick. Amazon (AWS) offers `.link` domains for about $5 a year. 
-  - Steps in images:
-    - When you're logged into the AWS Console, type `Route 53` in the search bar at the top and select the `Route 53` service from the results. 
-    - <img width="75%" alt="Screen Shot 2022-08-30 at 12 57 52 PM" src="https://user-images.githubusercontent.com/43178667/187486516-18f4f480-eb60-46e7-9597-1ff4c92a28f3.png">
-- **NB** Amazon claims it can take up to three days to register a domain. Our experience is that registration with `.link` domains takes... [to fill in] ... on average. 
-- You'll receive a few emails from Amazon once you complete this process. You will need to verify/validate the email address you used when you filled out the Registrant Information form when you were completing the domain name registration process earlier. Simply the click on the link in the email you receive to verify your address.
+## Step 1: Sign up for a Github Account
+## Step 2: Fork the Terraform-only version of this project
+## Step 3: Sign up for an AWS account
+### Step 4: Register a domain name with AWS   
+`Route 53` is the AWS domain management service. We're going to use it to register a domain. It will cost between $10-$50 year depending on which domain you pick. Amazon (AWS) offers `.link` domains for about $5 a year. 
 
+#### 4.1 - Go to the AWS Route 53 page
 
-- Retrieve AWS credentials (Secret Access Key)
+When you're logged into the AWS Console, type `Route 53` in the search bar at the top and select the `Route 53` service from the results. 
+
+#### 4.2 - Start the domain registration process
+<img width="75%" alt="Screen Shot 2022-08-30 at 12 57 52 PM" src="https://user-images.githubusercontent.com/43178667/187486516-18f4f480-eb60-46e7-9597-1ff4c92a28f3.png">
+
+**NB** Amazon claims it can take up to three days to register a domain. Our experience is that registration with `.link` domains takes less than 10 minutes on average.
+
+You'll receive a few emails from Amazon once you complete this process. You will need to verify/validate the email address you used when you filled out the Registrant Information form when you were completing the domain name registration process earlier. Simply the click on the link in the email you receive to verify your address.
+
+Once you receive the confirmation message that your domain has been registered, you can proceed to the next steps.
+
+## Step 5: Retrieve AWS credentials (Secret Access Key)
 - Sign up for Terraform Cloud
 - Create an organization, workspace and connect to Github
 - Create a variable set for your credentials
