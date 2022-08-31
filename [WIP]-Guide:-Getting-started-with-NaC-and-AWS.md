@@ -20,7 +20,20 @@ We're going to use GitHub to store your copy of the project. This allows you to 
 
 So let's do it. [Let's sign-up for GitHub](https://github.com/signup).
 
-## Step 2: Fork the Terraform-only version of this project
+## Step 2: Fork the Nightscout-as-Code project
+
+Forking is where we make a copy of the code you're going to run. Unlike a "copy" however, a fork retains a link to the original project, making it easier for you to keep your personal copy up to date with any changes that are released to the "source" (or original) project. 
+
+So, once you're logged into GitHub, visit the [Nightscout-as-Code project](https://github.com/pkolyvas/nightscout-as-code) and hit the fork button!
+
+<img width="981" alt="nac_fork-project" src="https://user-images.githubusercontent.com/43178667/187680516-2de949e8-c8ea-4dd2-a986-65e6252162df.png">
+
+Next you'll see a screen to **Create a new fork**. The default settings are just about right for most users of this guide. Click on the **Create fork** button.
+
+<img width="784" alt="nac_create_fork_form" src="https://user-images.githubusercontent.com/43178667/187680821-fac43e30-ecbe-4283-9c11-48a220d6d51e.png">
+
+We're done with Step 2!
+
 ## Step 3: Sign up for an AWS account
 ## Step 4: Register a domain name with AWS   
 `Route 53` is the AWS domain management service. We're going to use it to register a domain. It will cost between $10-$50 year depending on which domain you pick. Amazon (AWS) offers `.link` domains for about $5 a year. 
