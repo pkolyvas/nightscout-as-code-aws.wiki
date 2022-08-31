@@ -12,8 +12,30 @@ It might seem daunting at first but there really are just a few pieces of the pu
 
 [To do: flowchart / graphic of how this all ties together]
 
-**Using these as I plan out the writing**
-Steps:
+### Before getting started
+
+- [Have a good look at the Nightscout documentation](https://nightscout.github.io). Read as much as you can beforehand. It's ok if some technical aspects of running Nightscout escape you. This guide is built with a bit of a cargo-cult approach in mind. Do the steps, sequentially, and you should be ok. 
+
+### What you'll need
+
+- A credit card (for AWS). See [more about costs here](./faq).
+- A valid email address
+- 1 hour to go through these steps. You don't need to go over them before you start, but do go step by step. 
+
+### Other things that are nice to have
+
+- Use of a password manager is *strongly* recommended. Popular options are BitWarden, 1Password, LastPass, Keepass (and its many variants) among others. You really don't want this stuff lying around or forgotten. Besides, if you're not using a password manager already, you'll find it a lifesaver later on down the road when you can't remember `the important thing you need right now`.
+
+### What else you should know
+
+You pretty much can't break anything. One of the big benefits of using Terraform to do the deployment (and many other [IaC](https://en.wikipedia.org/wiki/Infrastructure_as_code) tools) is that you can just destroy everything and start again easily. 
+
+So, as you progress here, don't worry if you feel like you made a mistake, or missed something. Sometimes, the problem is with the instructions—so don't be shy about suggesting an edit either. 
+
+And now, let's do this.
+
+***
+
 ## Step 1: Sign up for a Github Account
 
 We're going to use GitHub to store your copy of the project. This allows you to customize it easily if you like, later on down the road. More importantly, in later steps it will allow you to easily keep your Nightscout CGM service up to date. In other words, GitHub is where the code will be stored for you. 
