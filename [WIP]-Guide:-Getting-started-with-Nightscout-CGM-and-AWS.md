@@ -35,6 +35,14 @@ Next you'll see a screen to **Create a new fork**. The default settings are just
 You should now have your very own fork (or copy) of the project. We're done with Step 2!
 
 ## Step 3: Sign up for an AWS account
+
+Next we need an AWS account. AWS is the [public cloud](https://en.wikipedia.org/wiki/Cloud_computing#Public_cloud) where you're going to install and configure Nightscout. The whole [Wikipedia article on cloud computing](https://en.wikipedia.org/wiki/Cloud_computing) is worth a read if you're interested.
+
+AWS isn't free, so you're going to need a credit card, a phone number and more. If this is giving you pause, have a look at the [F.A.Q.](./faq) for what it might cost and more. 
+
+
+
+
 ## Step 4: Register a domain name with AWS   
 `Route 53` is the AWS domain management service. We're going to use it to register a domain. It will cost between $10-$50 year depending on which domain you pick. Amazon (AWS) offers `.link` domains for about $5 a year. 
 
