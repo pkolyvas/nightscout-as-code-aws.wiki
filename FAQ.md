@@ -7,7 +7,7 @@ If you use the files in this project as-is, it should cost you about $5/month (U
 But don't take our word for it... here's the open source [infracost](https://www.infracost.io/docs/) tool's output:   
 
 <img width="1169" alt="Screen Shot 2022-08-31 at 4 40 24 PM" src="https://user-images.githubusercontent.com/43178667/187768175-d3dd694a-53af-41ed-9372-888472e891fe.png">   
-_NB—This cost breakdown is missing the montly cost of the Route53 zone that was created when you registered your domain via AWS. That's an additional .50/month._
+__NB—This cost breakdown is missing the montly cost of the Route53 zone that was created when you registered your domain via AWS. That's an additional .50/month.__
 
 
 There are different costs for different geographical regions and, more importantly for this question, different costs depending on which AWS services you use.
