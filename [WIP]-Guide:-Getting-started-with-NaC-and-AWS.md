@@ -6,7 +6,9 @@ AWS is, in our opinion, a good starting point because it's relatively reliable a
 
 It might seem daunting at first but there really are just a few pieces of the puzzle that fit together:
 
-- GitHub: where you store the code and configuration that defines, or more appropriately *describes*, how your Nightscout is 
+- GitHub: where you store the code and configuration that defines, or more appropriately *describes*, how your Nightscout is configured
+- AWS: is the virtual network and computing hardware where nightscout will run 
+- Terraform Cloud: is how you take the description of your nightscout configuration (in GitHub) and turn it into a working service in AWS.
 
 
 **Using these as I plan out the writing**
