@@ -14,6 +14,8 @@ This project uses the bare minimum of services for a predictable cost. It uses t
 
 There's a free tier of AWS that would be nearly-free for the first year, but the caveat is that, after the free period is over, it would cost double what this project's default configuration would cost. So, you know, do the math. There are lots of resources online to help you calculate the cost once you develop a certain degree of comfort. 
 
+***
+
 ### Q. Why use a public cloud provider over hosting it myself at home?
 
 It really depends on what kind of challenge you're looking for. Running Nightscout on your own hardware, at home, adds a lot of variables. For some of us, those are fun challenges, and exploring how this stuff works—and getting it to work—brings great joy. But if you don't want to have to worry about equipment failure, maintenance, and more, a public cloud provider can abstract away all the pain of doing a substantial part of this yourself. 
