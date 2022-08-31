@@ -16,7 +16,7 @@ Steps:
 ## Step 1: Sign up for a Github Account
 ## Step 2: Fork the Terraform-only version of this project
 ## Step 3: Sign up for an AWS account
-### Step 4: Register a domain name with AWS   
+## Step 4: Register a domain name with AWS   
 `Route 53` is the AWS domain management service. We're going to use it to register a domain. It will cost between $10-$50 year depending on which domain you pick. Amazon (AWS) offers `.link` domains for about $5 a year. 
 
 #### 4.1 - Go to the AWS Route 53 page
