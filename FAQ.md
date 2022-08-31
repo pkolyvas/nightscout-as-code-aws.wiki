@@ -8,7 +8,7 @@ There are different costs for different geographical regions and, more important
 
 This project uses the bare minimum of services for a predictable cost. It uses the smallest possible virtual computer (or instance). Other costs are related to your domain name. But that's about it. 
 
-There's a free tier of AWS that would be nearly-free for the first year, but the caveat is that, the following year(s), it would cost double what this project's default configuration would cost and so, you know, do the math. There are lots of resources online to help you calculate the cost. [Todo Example]
+There's a free tier of AWS that would be nearly-free for the first year, but the caveat is that, after the free period is over, it would cost double what this project's default configuration would cost. So, you know, do the math. There are lots of resources online to help you calculate the cost once you develop a certain degree of comfort. 
 
 ### Q. Why use a public cloud provider over hosting it myself at home?
 
