@@ -5,7 +5,7 @@ Cue `it depends` by `pretty much everyone all the time`.
 If you use the files in this project as-is, it should cost you about $5/month (USD) if you're hosting your Nightscout in AWS's North American regions. *Note that the default region in the Nightscout-as-Code project is roughly in Ohio*. 
 
 But don't take our word for it... here's the open source [infracost](https://www.infracost.io/docs/) tool's output:
-<img width="2567" alt="Screen Shot 2022-08-31 at 3 02 32 PM" src="https://user-images.githubusercontent.com/43178667/187767940-05bd55a6-2737-4490-9b83-6f9e57c92c0e.png">
+<img width="1169" alt="Screen Shot 2022-08-31 at 4 40 24 PM" src="https://user-images.githubusercontent.com/43178667/187768175-d3dd694a-53af-41ed-9372-888472e891fe.png">
 
 There are different costs for different geographical regions and, more importantly for this question, different costs depending on which AWS services you use.
 
