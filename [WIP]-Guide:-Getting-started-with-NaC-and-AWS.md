@@ -32,7 +32,7 @@ Next you'll see a screen to **Create a new fork**. The default settings are just
 
 <img width="784" alt="nac_create_fork_form" src="https://user-images.githubusercontent.com/43178667/187680821-fac43e30-ecbe-4283-9c11-48a220d6d51e.png">
 
-We're done with Step 2!
+You should now have your very own fork (or copy) of the project. We're done with Step 2!
 
 ## Step 3: Sign up for an AWS account
 ## Step 4: Register a domain name with AWS   
