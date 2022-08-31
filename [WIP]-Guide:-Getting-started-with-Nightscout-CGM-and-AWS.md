@@ -46,9 +46,9 @@ Once you have your shiny new GitHub account, and you're logged in, you can move 
 
 ## Step 2: Fork the Nightscout-as-Code project
 
-Forking is where we make a copy of the code you're going to run. Unlike a "copy" however, a fork retains a link to the original project, making it easier for you to keep your personal copy up to date with any changes that are released to the "source" (or original) project. 
+Forking is where you make a copy of the code you're going to run. Unlike a simple "copy" however, a fork retains a link to the original project, making it easier for you to keep your personal copy up to date. This is because you can easily update your copy with any changes that are made to the “source” (or original or upstream) project. We'll save that for another guide, however. 
 
-So, once you're logged into GitHub, visit the [Nightscout-as-Code project](https://github.com/pkolyvas/nightscout-as-code) and hit the fork button!
+Now that you're logged into GitHub, visit the [Nightscout-as-Code project](https://github.com/pkolyvas/nightscout-as-code) and hit the fork button!
 
 <img width="981" alt="nac_fork-project" src="https://user-images.githubusercontent.com/43178667/187680516-2de949e8-c8ea-4dd2-a986-65e6252162df.png">
 
