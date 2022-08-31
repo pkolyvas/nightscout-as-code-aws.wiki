@@ -42,6 +42,8 @@ We're going to use GitHub to store your copy of the project. This allows you to 
 
 So let's do it. [Let's sign-up for GitHub](https://github.com/signup).
 
+Once you have your shiny new GitHub account, and you're logged in, you can move on to step 2. 
+
 ## Step 2: Fork the Nightscout-as-Code project
 
 Forking is where we make a copy of the code you're going to run. Unlike a "copy" however, a fork retains a link to the original project, making it easier for you to keep your personal copy up to date with any changes that are released to the "source" (or original) project. 
