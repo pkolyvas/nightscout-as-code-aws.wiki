@@ -1,6 +1,6 @@
 ### Q. How much will it cost to run Nightscout in AWS?
 
-Cue `it depends`. 
+Cue `it depends` by `pretty much everyone all the time`. 
 
 If you use the files in this project as-is, it should cost you about $5/month (USD) if you're hosting your Nightscout in AWS's North American regions. *Note that the default region in the Nightscout-as-Code project is roughly in Ohio*. 
 
