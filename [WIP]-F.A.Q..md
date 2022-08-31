@@ -2,7 +2,7 @@
 
 Cue `it depends`. 
 
-If you use the files in this project as-is, it should cost you about $5/month (USD) if you're hosting your Nightscout in AWS's North American areas. *Note that the default area in the Nightscout-as-Code project is roughly in Ohio*. 
+If you use the files in this project as-is, it should cost you about $5/month (USD) if you're hosting your Nightscout in AWS's North American regions. *Note that the default region in the Nightscout-as-Code project is roughly in Ohio*. 
 
 There are different costs for different geographical regions and, more importantly for this question, different costs depending on which AWS services you use.
 
