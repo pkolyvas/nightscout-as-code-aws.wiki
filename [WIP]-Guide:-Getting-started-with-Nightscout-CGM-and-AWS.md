@@ -66,7 +66,6 @@ AWS isn't free, so you're going to need a credit card, a phone number and more. 
 
 
 
-
 ## Step 4: Register a domain name with AWS   
 `Route 53` is the AWS domain management service. We're going to use it to register a domain. It will cost between $10-$50 year depending on which domain you pick. Amazon (AWS) offers `.link` domains for about $5 a year. 
 
@@ -84,6 +83,15 @@ You'll receive a few emails from Amazon once you complete this process. You will
 Once you receive the confirmation message that your domain has been registered, you can proceed to the next steps.
 
 ## Step 5: Retrieve AWS credentials (Secret Access Key)
+
+Ok. So this is where the rubber starts to meet the road. These two strings of text that you're going to get in this next step are precious. Very precious. 
+
+![giphy](https://user-images.githubusercontent.com/43178667/187790212-b2247ed1-d1ed-4d70-a5d6-1bc34d608395.gif)
+
+Not to flog a dead horse...
+
+Oh wait, that's exactly what we need to do. Because before we retreive your AWS keys, you need to understand that the default keys allow you to do **ANYTHING** on AWS and so, if they're compromised (retreived by someone else), you could be the recipient of a massive bill. Look, we don't mean to scare you, but no one wants a million-dollar AWS bill. 
+
 
 ## Step 6: Sign up for Terraform Cloud
 ## Step 7: Configure Terraform Cloud
