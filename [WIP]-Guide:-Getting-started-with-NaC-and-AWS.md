@@ -33,8 +33,8 @@ You'll receive a few emails from Amazon once you complete this process. You will
 Once you receive the confirmation message that your domain has been registered, you can proceed to the next steps.
 
 ## Step 5: Retrieve AWS credentials (Secret Access Key)
-- Sign up for Terraform Cloud
-- Create an organization, workspace and connect to Github
-- Create a variable set for your credentials
-- Deploy Nightscout!
+
+## Step 6: Sign up for Terraform Cloud
+## Step 7: Configure Terraform Cloud
+## Step 8: Deploy Nightscout!
 
