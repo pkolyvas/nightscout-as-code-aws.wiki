@@ -7,13 +7,19 @@ AWS is, in our opinion, a good starting point because it's relatively reliable a
 It might seem daunting at first but there really are just a few pieces of the puzzle that fit together:
 
 - GitHub: where you store the code and configuration that defines, or more appropriately *describes*, how your Nightscout is configured
-- AWS: is the virtual network and computing hardware where nightscout will run 
-- Terraform Cloud: is how you take the description of your nightscout configuration (in GitHub) and turn it into a working service in AWS.
+- AWS: is the virtual network and computing hardware where Nightscout will run 
+- Terraform Cloud: is how you take the description of your Nightscout configuration (in GitHub) and turn it into a working service in AWS.
 
+[To do: flowchart / graphic of how this all ties together]
 
 **Using these as I plan out the writing**
 Steps:
 ## Step 1: Sign up for a Github Account
+
+We're going to use GitHub to store your copy of the project. This allows you to customize it easily if you like, later on down the road. More importantly, in later steps it will allow you to easily keep your Nightscout CGM service up to date. In other words, GitHub is where the code will be stored for you. 
+
+So let's do it. [Let's sign-up for GitHub](https://github.com/signup).
+
 ## Step 2: Fork the Terraform-only version of this project
 ## Step 3: Sign up for an AWS account
 ## Step 4: Register a domain name with AWS   
