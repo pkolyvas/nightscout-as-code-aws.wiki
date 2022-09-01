@@ -62,7 +62,9 @@ You should now have your very own fork (or copy) of the project. We're done with
 
 ## Step 3: Sign up for an AWS account
 
-Next we need to [create an AWS account](https://portal.aws.amazon.com/gp/aws/developer/registration/index.html?nc2=h_ct&src=header_signup). AWS is the [public cloud](https://en.wikipedia.org/wiki/Cloud_computing#Public_cloud) where you're going to install and configure Nightscout. The whole [Wikipedia article on cloud computing](https://en.wikipedia.org/wiki/Cloud_computing) is worth a read if you're interested.
+Next we need to **[create an AWS account](https://portal.aws.amazon.com/gp/aws/developer/registration/index.html?nc2=h_ct&src=header_signup)**. 
+
+AWS is the [public cloud](https://en.wikipedia.org/wiki/Cloud_computing#Public_cloud) where you're going to install and configure Nightscout. The whole [Wikipedia article on cloud computing](https://en.wikipedia.org/wiki/Cloud_computing) is worth a read if you're interested.
 
 AWS isn't free, so you're going to need a credit card, a phone number and more. If this is giving you pause, have a look at the [F.A.Q.](./faq) for what it might cost and more. 
 
