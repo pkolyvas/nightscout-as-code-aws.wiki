@@ -66,25 +66,7 @@ Next we need an AWS account. AWS is the [public cloud](https://en.wikipedia.org/
 
 AWS isn't free, so you're going to need a credit card, a phone number and more. If this is giving you pause, have a look at the [F.A.Q.](./faq) for what it might cost and more. 
 
-
-
-## Step 4: Register a domain name with AWS   
-`Route 53` is the AWS domain management service. We're going to use it to register a domain. It will cost between $10-$50 year depending on which domain you pick. Amazon (AWS) offers `.link` domains for about $5 a year. 
-
-#### 4.1 - Go to the AWS Route 53 page
-
-When you're logged into the AWS Console, type `Route 53` in the search bar at the top and select the `Route 53` service from the results. 
-
-#### 4.2 - Start the domain registration process
-<img width="75%" alt="Screen Shot 2022-08-30 at 12 57 52 PM" src="https://user-images.githubusercontent.com/43178667/187486516-18f4f480-eb60-46e7-9597-1ff4c92a28f3.png">
-
-**NB** Amazon claims it can take up to three days to register a domain. Our experience is that registration with `.link` domains takes less than 10 minutes on average.
-
-You'll receive a few emails from Amazon once you complete this process. You will need to verify/validate the email address you used when you filled out the Registrant Information form when you were completing the domain name registration process earlier. Simply the click on the link in the email you receive to verify your address.
-
-Once you receive the confirmation message that your domain has been registered, you can proceed to the next steps.
-
-## Step 5: Retrieve AWS credentials (Secret Access Key)
+## Step 4: Retrieve AWS credentials (Secret Access Key)
 
 Ok. So this is where the rubber starts to meet the road. These two strings of text that you're going to get in this next step are precious. Very precious. 
 
@@ -102,6 +84,22 @@ Alright, let's get to the actual work.
 
 - Log into the AWS Console.
 - Click on []
+
+## Step 5: Register a domain name with AWS   
+`Route 53` is the AWS domain management service. We're going to use it to register a domain. It will cost between $10-$50 year depending on which domain you pick. Amazon (AWS) offers `.link` domains for about $5 a year. 
+
+#### 4.1 - Go to the AWS Route 53 page
+
+When you're logged into the AWS Console, type `Route 53` in the search bar at the top and select the `Route 53` service from the results. 
+
+#### 4.2 - Start the domain registration process
+<img width="75%" alt="Screen Shot 2022-08-30 at 12 57 52 PM" src="https://user-images.githubusercontent.com/43178667/187486516-18f4f480-eb60-46e7-9597-1ff4c92a28f3.png">
+
+**NB** Amazon claims it can take up to three days to register a domain. Our experience is that registration with `.link` domains takes less than 10 minutes on average.
+
+You'll receive a few emails from Amazon once you complete this process. You will need to verify/validate the email address you used when you filled out the Registrant Information form when you were completing the domain name registration process earlier. Simply the click on the link in the email you receive to verify your address.
+
+Once you receive the confirmation message that your domain has been registered, you can proceed to the next steps.
 
 ## Step 6: Sign up for Terraform Cloud
 ## Step 7: Configure Terraform Cloud
