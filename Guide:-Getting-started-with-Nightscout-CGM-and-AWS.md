@@ -1,3 +1,5 @@
+# NB: THIS IS A WORK-IN-PROGRESS
+
 ## Running Nightscout on AWS: What you should know
 
 Running any web service publicly comes with some requirements and responsibilities; it can also open you up to a host of issues related to cost and security.
