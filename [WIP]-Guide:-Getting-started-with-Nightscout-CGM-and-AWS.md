@@ -90,7 +90,7 @@ Ok. So this is where the rubber starts to meet the road. These two strings of te
 
 Not to flog a dead horse...
 
-Oh wait, that's exactly what we need to do. Because before we retrieve your AWS keys, you need to understand that the default keys allow you to do **ANYTHING** on AWS and so, if they're compromised (acquired by someone else), you could be the recipient of a massive bill. Look, we don't mean to scare you, but no one wants a terrifying AWS bill. 
+Oh wait, that's exactly what we need to do. Because before we retrieve your AWS keys, you need to understand that the root keys allow you to do **ANYTHING** on AWS and so, if they're compromised (acquired by someone else), you could be the recipient of a massive bill. Look, we don't mean to scare you, but no one wants a terrifying AWS bill. 
 
 Part of the insistence here that you need to be careful is that this whole project should be about peace of mind. Nightscout is about peace of mind, and running it shouldn't add any stress to your lives, at least as little as possible. So all of this just to say that you need to keep these "passwords" safe. If you haven't taken the nudge to get a password manager from earlier on in this guide, consider this a second poke.
 
