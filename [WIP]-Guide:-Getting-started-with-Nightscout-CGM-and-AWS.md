@@ -2,7 +2,7 @@
 
 Running any web service publicly comes with some requirements and responsibilities; it can also open you up to a host of issues related to cost and security.
 
-AWS is, in our opinion, a good starting point because it's relatively reliable and well understood. Also the configurations that form this project include sane defaults that should minimize security risks. Additionally, because all the code used to run Nightscout on AWS is public, it makes it easier to audit, modify and update over time. 
+AWS is, in our opinion, a good starting point because it's relatively reliable and well understood. Also, the configurations that form this project include sane defaults that should minimize security risks. Additionally, because all the code used to run Nightscout on AWS is public, it makes it easier to audit, modify and update over time. 
 
 It might seem daunting at first but there really are just a few pieces of the puzzle that fit together:
 
@@ -90,8 +90,16 @@ Ok. So this is where the rubber starts to meet the road. These two strings of te
 
 Not to flog a dead horse...
 
-Oh wait, that's exactly what we need to do. Because before we retreive your AWS keys, you need to understand that the default keys allow you to do **ANYTHING** on AWS and so, if they're compromised (retreived by someone else), you could be the recipient of a massive bill. Look, we don't mean to scare you, but no one wants a million-dollar AWS bill. 
+Oh wait, that's exactly what we need to do. Because before we retrieve your AWS keys, you need to understand that the default keys allow you to do **ANYTHING** on AWS and so, if they're compromised (acquired by someone else), you could be the recipient of a massive bill. Look, we don't mean to scare you, but no one wants a terrifying AWS bill. 
 
+Part of the insistence here that you need to be careful is that this whole project should be about peace of mind. Nightscout is about peace of mind, and running it shouldn't add any stress to your lives, at least as little as possible. So all of this just to say that you need to keep these "passwords" safe. If you haven't taken the nudge to get a password manager from earlier on in this guide, consider this a second poke.
+
+![flogging a dead horse-like-thing-that-acutally-a-camel](https://user-images.githubusercontent.com/43178667/187823926-17b4f6d0-33fb-4bb4-bcdb-eb2b4b441677.gif)
+
+Alright, let's get to the actual work.
+
+- Log into the AWS Console.
+- Click on []
 
 ## Step 6: Sign up for Terraform Cloud
 ## Step 7: Configure Terraform Cloud
