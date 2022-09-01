@@ -102,6 +102,5 @@ You'll receive a few emails from Amazon once you complete this process. You will
 Once you receive the confirmation message that your domain has been registered, you can proceed to the next steps.
 
 ## Step 6: Sign up for Terraform Cloud
-## Step 7: Configure Terraform Cloud
-## Step 8: Deploy Nightscout!
+## Step 7: Configure Terraform Cloud & Deploy Nightscout!
 
