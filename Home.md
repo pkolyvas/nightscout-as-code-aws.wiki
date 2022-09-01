@@ -1,3 +1,5 @@
 Welcome to the nightscout-as-code wiki!
 
-See the sidebar for Guides and the F.A.Q. ->
+## [Deploy Nightscout on AWS](./Guide:-Getting-started-with-Nightscout-CGM-and-AWS)
+
+## [FAQ](./faq)
