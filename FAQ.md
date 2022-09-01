@@ -19,6 +19,3 @@ There's a free tier of AWS that would be nearly-free for the first year, but the
 ### Q. Why use a public cloud provider over hosting it myself at home?
 
 It really depends on what kind of challenge you're looking for. Running Nightscout on your own hardware, at home, adds a lot of variables. For some of us, those are fun challenges. Exploring how this stuff works—and getting it to work—brings great joy. But if you don't want to have to worry about equipment failure, maintenance, and more, a public cloud provider can abstract away all the pain of doing a substantial part of this yourself. 
-
-Conversely, we can't emphasize enough that there some risks. Someone could compromise your account, and you could be on the hook for a huge bill, so it's important to be sure you're willing to try this. 
-
