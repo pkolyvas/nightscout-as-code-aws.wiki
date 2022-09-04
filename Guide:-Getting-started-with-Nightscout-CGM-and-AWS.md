@@ -2,37 +2,64 @@
 
 ## Running Nightscout on AWS: What you should know
 
-Running any web service publicly comes with some requirements and responsibilities; it can also open you up to a host of issues related to cost and security.
+This guide will take you step-by-step to install and configure Nightscout on AWS. 
 
-AWS is, in our opinion, a good starting point because it's relatively reliable and well understood. Also, the configurations that form this project include sane defaults that should minimize security risks. Additionally, because all the code used to run Nightscout on AWS is public, it makes it easier to audit, modify and update over time. 
+AWS is, in our opinion, a good public cloud option because it's relatively reliable and well understood. Also, the configurations that form this project include sane defaults that should minimize security risks. Finally, because all the code used to run Nightscout on AWS is public, it makes it easier to audit, modify and update over time. 
 
 It might seem daunting at first but there really are just a few pieces of the puzzle that fit together:
 
 - GitHub: where you store the code and configuration that defines, or more appropriately *describes*, how your Nightscout is configured
-- AWS: is the virtual network and computing hardware where Nightscout will run 
+- AWS: is, basically, the data center where your copy of nightscout will run (or be served)
 - Terraform Cloud: is how you take the description of your Nightscout configuration (in GitHub) and turn it into a working service in AWS.
 
 [To do: flowchart / graphic of how this all ties together]
 
 ### Before getting started
 
-- [Have a good look at the Nightscout documentation](https://nightscout.github.io). Read as much as you can beforehand. It's ok if some technical aspects of running Nightscout escape you. This guide is built with a bit of a cargo-cult approach in mind. Do the steps, sequentially, and you should be ok. 
+- [Have a good look at the Nightscout documentation](https://nightscout.github.io). Read as much as you can beforehand. It's ok if some technical aspects of running Nightscout escape you. This guide is built with a bit of a [cargo-cult](https://en.wikipedia.org/wiki/Cargo_cult) approach in mind; do the steps, sequentially, and you should be ok. 
 
 ### What you'll need
 
 - A credit card (for AWS). See [more about costs here](./faq).
 - A valid email address
+- A phone number that can receive SMS messages (text messages)
 - 1 hour to go through these steps. You don't need to go over them before you start, but do go step by step. 
+
+### The links you'll need, in one place
+
+The guide is designed to be followed step by step, but here are the links you're going to need all in once place:
+- [GitHub sign-up](https://github.com/signup)
+- [Nightscout as Code Project (Repository)](https://github.com/pkolyvas/nightscout-as-code)
+- [AWS sign-up](https://portal.aws.amazon.com/billing/signup#/start/email)
+- [AWS console login](console.aws.amazon.com)
+- Terraform Cloud sign-up
+- Terraform cloud login
+
+### Video Howto
+
+We've also got a video walkthough of this guide. They go well together, but you should easily be able to use either one.
+
+
 
 ### Other things that are nice to have
 
-- Use of a password manager is *strongly* recommended. Popular options are BitWarden, 1Password, LastPass, Keepass (and its many variants) among others. You really don't want this stuff lying around or forgotten. Besides, if you're not using a password manager already, you'll find it a lifesaver later on down the road when you can't remember `the important thing you need right now`.
+- Use of a password manager is *strongly* recommended. Popular options are [BitWarden](https://bitwarden.com), [LastPass](https://www.lastpass.com), [Keepass (and its many variants)](https://keepass.info/download.html) among others. You really don't want this stuff lying around or forgotten. Besides, if you're not using a password manager already, you'll find it a lifesaver later on down the road when you can't remember `that important thing you need right now`.
 
 ### What else you should know
 
-You pretty much can't break anything. One of the big benefits of using Terraform to do the deployment (and many other [IaC](https://en.wikipedia.org/wiki/Infrastructure_as_code) tools) is that you can just destroy everything and start again easily. 
+You pretty much can't break anything. One of the big benefits of using Terraform to do the deployment (and many other [IaC](https://en.wikipedia.org/wiki/Infrastructure_as_code) tools) is that you can just wipe the slate clean and start again easily. 
 
-So, as you progress here, don't worry if you feel like you made a mistake, or missed something. Sometimes, the problem is with the instructions—so don't be shy about suggesting an edit either. 
+So, as you progress here, don't worry if you feel like you made a mistake, or missed something. Sometimes, the problem is with the instructions—so don't be shy about suggesting an edit either.
+
+Which brings us to the last of the housekeeping....
+
+### Getting Help
+
+For help with Nightscout, please follow the information in the [Nightscout guide](https://nightscout.github.io/#who-can-help-me).
+
+Additionally, for Nightscout, the [developer community Discord](https://discord.gg/zg7CvCQ) is very active and a great resource for all things T1 + technology. However, do make sure you've [read the written Nightscout documentation](https://nightscout.github.io) first as you'll likely be pointed back there if it's clear you haven't.
+
+For help with this project, please start a new discussion thread here, or, find us on the developer community discord linked in the previous paragraph. 
 
 And now, let's do this.
 
@@ -68,7 +95,23 @@ AWS is the [public cloud](https://en.wikipedia.org/wiki/Cloud_computing#Public_c
 
 AWS isn't free, so you're going to need a credit card, a phone number and more. If this is giving you pause, have a look at the [F.A.Q.](./faq) for what it might cost and more. 
 
-## Step 4: Retrieve AWS credentials (Secret Access Key)
+## Step 4: Register a domain name with AWS   
+`Route 53` is the AWS domain management service. We're going to use it to register a domain. It will cost between $10-$50 year depending on which domain you pick. Amazon (AWS) offers `.link` domains for about $5 a year. 
+
+#### 4.1 - Go to the AWS Route 53 page
+
+When you're logged into the AWS Console, type `Route 53` in the search bar at the top and select the `Route 53` service from the results. 
+
+#### 4.2 - Start the domain registration process
+<img width="75%" alt="Screen Shot 2022-08-30 at 12 57 52 PM" src="https://user-images.githubusercontent.com/43178667/187486516-18f4f480-eb60-46e7-9597-1ff4c92a28f3.png">
+
+**NB** Amazon claims it can take up to three days to register a domain. Our experience is that registration with `.link` domains takes less than 10 minutes on average.
+
+You'll receive a few emails from Amazon once you complete this process. You will need to verify/validate the email address you used when you filled out the Registrant Information form when you were completing the domain name registration process earlier. Simply the click on the link in the email you receive to verify your address.
+
+Once you receive the confirmation message that your domain has been registered, you can proceed to the next steps.
+
+## Step 5: Retrieve AWS credentials (Secret Access Key)
 
 Ok. So this is where the rubber starts to meet the road. These two strings of text that you're going to get in this next step are precious. Very precious. 
 
@@ -87,25 +130,21 @@ Alright, let's get to the actual work.
 - Log into the AWS Console.
 - Click on []
 
-## Step 5: Register a domain name with AWS   
-`Route 53` is the AWS domain management service. We're going to use it to register a domain. It will cost between $10-$50 year depending on which domain you pick. Amazon (AWS) offers `.link` domains for about $5 a year. 
-
-#### 4.1 - Go to the AWS Route 53 page
-
-When you're logged into the AWS Console, type `Route 53` in the search bar at the top and select the `Route 53` service from the results. 
-
-#### 4.2 - Start the domain registration process
-<img width="75%" alt="Screen Shot 2022-08-30 at 12 57 52 PM" src="https://user-images.githubusercontent.com/43178667/187486516-18f4f480-eb60-46e7-9597-1ff4c92a28f3.png">
-
-**NB** Amazon claims it can take up to three days to register a domain. Our experience is that registration with `.link` domains takes less than 10 minutes on average.
-
-You'll receive a few emails from Amazon once you complete this process. You will need to verify/validate the email address you used when you filled out the Registrant Information form when you were completing the domain name registration process earlier. Simply the click on the link in the email you receive to verify your address.
-
-Once you receive the confirmation message that your domain has been registered, you can proceed to the next steps.
-
 ## Step 6: Sign up for Terraform Cloud
 
 Now it's time to [sign up for a free Terraform Cloud account](https://app.terraform.io/public/signup/account).
 
 ## Step 7: Configure Terraform Cloud & Deploy Nightscout!
 
+#### Step 7.1 - Create an organization. 
+#### Step 7.2 - Add your AWS credentials by creating a Variable Set.
+#### Step 7.3 - Create your Nightscout workspace
+#### Step 7.4 - Deploy Nightscout
+
+## Step 8 - Log into Nightscouut
+
+## What's next?
+
+- [Todo] See the guide on configuring additional Nightscout features.
+- [Todo] See the guide on upgrading nightscout
+- [Todo] Further secure my nightcout (advanced)
