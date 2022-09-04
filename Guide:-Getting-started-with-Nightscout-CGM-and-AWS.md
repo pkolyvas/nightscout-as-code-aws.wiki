@@ -79,7 +79,7 @@ Forking is where you make a copy of the code you're going to run. Unlike a simpl
 
 Now that you're logged into GitHub, visit the [Nightscout-as-Code project](https://github.com/pkolyvas/nightscout-as-code) and hit the fork button!
 
-<img width="981" alt="nac_fork-project" src="https://user-images.githubusercontent.com/43178667/187680516-2de949e8-c8ea-4dd2-a986-65e6252162df.png">
+<img width="981" alt="nac_fork-project" src="https://user-images.githubusercontent.com/43178667/187680516-2de949e8-c8ea-4dd2-a986-65e6252162df.png">   
    
 Next you'll see a screen to **Create a new fork**. The default settings are just about right for most users of this guide. Click on the **Create fork** button.
 
