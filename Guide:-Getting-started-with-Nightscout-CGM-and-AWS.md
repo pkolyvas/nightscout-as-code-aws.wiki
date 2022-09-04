@@ -82,8 +82,9 @@ Now that you're logged into GitHub, visit the [Nightscout-as-Code project](https
 <img width="981" alt="nac_fork-project" src="https://user-images.githubusercontent.com/43178667/187680516-2de949e8-c8ea-4dd2-a986-65e6252162df.png">   
    
 Next you'll see a screen to **Create a new fork**. The default settings are just about right for most users of this guide. Click on the **Create fork** button.
-
-<img width="784" alt="nac_create_fork_form" style="border: 1px solid #f0F;" src="https://user-images.githubusercontent.com/43178667/187680821-fac43e30-ecbe-4283-9c11-48a220d6d51e.png">
+<kbd>
+<img width="784" alt="nac_create_fork_form" src="https://user-images.githubusercontent.com/43178667/187680821-fac43e30-ecbe-4283-9c11-48a220d6d51e.png">
+</kbd>
 
 You should now have your very own fork (or copy) of the project. We're done with Step 2!
 
