@@ -4,12 +4,12 @@
 
 This guide will take you step-by-step throught he process of installing and configuring Nightscout on AWS. 
 
-AWS is, in our opinion, a good public cloud option because it's relatively reliable and well understood. Also, the configurations that form this project include sane defaults that should minimize security risks. Finally, because all the code used to run Nightscout on AWS is public, it makes it easier to audit, modify and update over time. 
+AWS is, in our opinion, a good public cloud option. AWS is relatively reliable and well understood. Additionally, the configurations that form this project include sane defaults that should minimize security risks. Finally, because all the code used to run Nightscout on AWS is public, it makes it easier to audit, modify and update over time. 
 
-It might seem daunting at first but there really are just a few pieces of the puzzle that fit together:
+It might seem daunting at first, but there really are just a few pieces of the puzzle that fit together:
 
 - GitHub: where you store the code and configuration that defines, or more appropriately *describes*, how your Nightscout is configured
-- AWS: is, basically, the data center where your copy of nightscout will run (or be served)
+- AWS: basically the data center where your copy of Nightscout will run (or be served)
 - Terraform Cloud: is how you take the description of your Nightscout configuration (in GitHub) and turn it into a working service in AWS.
 
 [To do: flowchart / graphic of how this all ties together]
@@ -39,17 +39,17 @@ The guide is designed to be followed step by step, but here are the links you're
 
 We've also got a video walkthough of this guide. They go well together, but you should easily be able to use either one.
 
-
+[YouTube embed forthcoming]
 
 ### Other things that are nice to have
 
-- Use of a password manager is *strongly* recommended. Popular options are [BitWarden](https://bitwarden.com), [LastPass](https://www.lastpass.com), [Keepass (and its many variants)](https://keepass.info/download.html) among others. You really don't want this stuff lying around or forgotten. Besides, if you're not using a password manager already, you'll find it a lifesaver later on down the road when you can't remember `that important thing you need right now`.
+- Use of a password manager is *strongly* recommended. Popular options are [BitWarden](https://bitwarden.com), [LastPass](https://www.lastpass.com), [Keepass (and its many variants)](https://keepass.info/download.html) among others. Your web browser also probably has one built in. Please use it. You really don't want this stuff lying around or forgotten. Besides, if you're not using a password manager already, you'll find it a lifesaver later on down the road when you can't remember `that important thing you need right now`.
 
 ### What else you should know
 
-You pretty much can't break anything. One of the big benefits of using Terraform to do the deployment (and many other [IaC](https://en.wikipedia.org/wiki/Infrastructure_as_code) tools) is that you can just wipe the slate clean and start again easily. 
+You pretty much can't break anything. One of the big benefits of using Terraform to do the deployment (and many other [IaC](https://en.wikipedia.org/wiki/Infrastructure_as_code) tools) is that you can just wipe the slate clean and start again easily. So if it feels like things are going off the rails, take a breath, and it'll be ok.
 
-So, as you progress here, don't worry if you feel like you made a mistake, or missed something. Sometimes, the problem is with the instructions—so don't be shy about suggesting an edit either.
+So, as you progress here, don't worry if you feel like you made a mistake, or missed something. Sometimes, the problem is with the instructions, or the websites you're trying to use—so don't be shy about suggesting an edit to this guide.
 
 Which brings us to the last of the housekeeping....
 
@@ -67,20 +67,20 @@ And now, let's do this.
 
 ## Step 1: Sign up for a Github Account
 
-We're going to use GitHub to store your copy of the project. This allows you to customize it easily if you like, later on down the road. More importantly, in later steps it will allow you to easily keep your Nightscout CGM service up to date. In other words, GitHub is where the code will be stored for you. 
+We're going to use GitHub to store your copy of the project. So let's do it. 
 
-So let's do it. [Let's sign-up for GitHub](https://github.com/signup).
+[Let's sign-up for GitHub](https://github.com/signup).
 
 Once you have your shiny new GitHub account, and you're logged in, you can move on to step 2. 
 
 ## Step 2: Fork the Nightscout-as-Code project
 
-Forking is where you make a copy of the code you're going to run. Unlike a simple "copy" however, a fork retains a link to the original project, making it easier for you to keep your personal copy up to date. This is because you can easily update your copy with any changes that are made to the “source” (or original or upstream) project. We'll save that for another guide, however. 
+Forking is where you make a copy of the code you're going to run. Unlike a simple "copy" however, a fork retains a link to the original project, making it easier for you to keep your personal copy up to date. We'll save that for another guide, however. 
 
 Now that you're logged into GitHub, visit the [Nightscout-as-Code project](https://github.com/pkolyvas/nightscout-as-code) and hit the fork button!
 
 <img width="981" alt="nac_fork-project" src="https://user-images.githubusercontent.com/43178667/187680516-2de949e8-c8ea-4dd2-a986-65e6252162df.png">
-
+   
 Next you'll see a screen to **Create a new fork**. The default settings are just about right for most users of this guide. Click on the **Create fork** button.
 
 <img width="784" alt="nac_create_fork_form" src="https://user-images.githubusercontent.com/43178667/187680821-fac43e30-ecbe-4283-9c11-48a220d6d51e.png">
@@ -146,5 +146,5 @@ Now it's time to [sign up for a free Terraform Cloud account](https://app.terraf
 ## What's next?
 
 - [Todo] See the guide on configuring additional Nightscout features.
-- [Todo] See the guide on upgrading nightscout
+- [Todo] See the guide on upgrading/updating Nightscout via Github fork sync
 - [Todo] Further secure my nightcout (advanced)
