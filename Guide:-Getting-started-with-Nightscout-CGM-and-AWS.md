@@ -101,7 +101,13 @@ AWS isn't free, so you're going to need a credit card, a phone number and more. 
 
 #### Secure your AWS account with Multi-Factor Authentication (Optional, strongly recommend)
 
-[Words to support the title]
+#### Step 3.optional.1 - Log into the AWS Console.
+actual work.
+
+#### Step 3.optional.2 - Click on your account name in the top right
+#### Step 3.optional.3 - Click on "Security credentials" from the drop-down menu
+#### Step 3.optional.4 - Click on Multi-factor authentication (MFA)
+...[todo]
 
 ## Step 4: Register a domain name with AWS   
 `Route 53` is the AWS domain management service. We're going to use it to register a domain. It will cost between $10-$50 year depending on which domain you pick. Amazon (AWS) offers `.link` domains for about $5 a year. 
@@ -133,11 +139,19 @@ Part of the insistence here that you need to be careful is that this whole proje
 
 ![flogging a dead horse-like-thing-that-acutally-a-camel](https://user-images.githubusercontent.com/43178667/187823926-17b4f6d0-33fb-4bb4-bcdb-eb2b4b441677.gif)
 
-Alright, let's get to the actual work.
+Alright, let's get to work.
 
-- Log into the AWS Console.
-- Click on your account name in the top right
-
+#### Step 6.1 - Log into the AWS Console.
+#### Step 6.2 - Click on your account name in the top right
+#### Step 6.2 - Click on "Security credentials" from the drop-down menu
+#### Step 6.4 - Click on "Users"
+#### Step 6.5 - Click on "Add users"
+#### Step 6.6 - Give your new user a name & select Access key
+#### Step 6.7 - Attach existing policies directly
+- AmazonEC2FullAccess
+- AmazonRoute53FullAccess
+- AmazonVPCFullAccess
+#### Step 6.7 - Copy and store your new Access Key ID and Secret Access Key
 - 
 
 ## Step 6: Sign up for Terraform Cloud
@@ -148,7 +162,28 @@ Now it's time to [sign up for a free Terraform Cloud account](https://app.terraf
 
 #### Step 7.1 - Create an organization. 
 #### Step 7.2 - Add your AWS credentials by creating a Variable Set.
+- Create new variable set, apply to all workspaces
+- Create two environment variables (env)
+    -  First environment variable
+        - In the key field, type (exactly): `AWS_ACCESS_KEY_ID` 
+        - In the value field enter your AWS_ACCESS_KEY_ID from Step 6.7 above
+        - Click save variable
+    - Second environment variable
+        - In the key field, type (exactly): `AWS_SECRET_ACCESS_KEY`
+        - In the valur field, enter your AWS_SECRET_ACCESS_KEY from Step 6.7
+        - CLikc Save variable
+    - Click `Save variable set`
+
 #### Step 7.3 - Create your Nightscout workspace
+- Click on "Workspaces"
+- Click on "New workspace"
+- Click on "Version control workflow"
+- Select "Github.com" from the GitHub drop-down button
+- Connect to you GitHub account to your Terraform Cloud account
+- Select the Nightscout-as-Code repository you forked (copied) in Step 2 
+- 
+
+
 #### Step 7.4 - Deploy Nightscout
 
 ## Step 8 - Log into Nightscouut
