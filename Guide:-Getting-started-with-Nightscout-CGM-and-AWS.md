@@ -117,7 +117,11 @@ actual work.
 When you're logged into the AWS Console, type `Route 53` in the search bar at the top and select the `Route 53` service from the results. 
 
 #### 4.2 - Start the domain registration process
+<kbd>
 <img width="75%" alt="Screen Shot 2022-08-30 at 12 57 52 PM" src="https://user-images.githubusercontent.com/43178667/187486516-18f4f480-eb60-46e7-9597-1ff4c92a28f3.png">
+</kbd>
+
+[TODO] Screen shots with steps
 
 **NB** Amazon claims it can take up to three days to register a domain. Our experience is that registration with `.link` domains takes less than 10 minutes on average.
 
