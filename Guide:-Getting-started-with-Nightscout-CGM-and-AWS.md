@@ -39,7 +39,7 @@ The guide is designed to be followed step by step, but here are the links you're
 
 We've also got a video walkthough of this guide. They go well together, but you should easily be able to use either one.
 
-[![Nightscout on AWS Video Walkthrough]](https://img.youtube.com/vi/wYFVhtsvL_A/0.jpg)
+[![Nightscout on AWS Video Walkthrough](https://img.youtube.com/vi/wYFVhtsvL_A/0.jpg)]((https://www.youtube.com/watch?v=wYFVhtsvL_A))
 
 ### Other things that are nice to have
 
