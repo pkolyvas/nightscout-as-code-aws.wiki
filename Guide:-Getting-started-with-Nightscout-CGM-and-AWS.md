@@ -2,7 +2,7 @@
 
 ## Running Nightscout on AWS: What you should know
 
-This guide will take you step-by-step to install and configure Nightscout on AWS. 
+This guide will take you step-by-step throught he process of installing and configuring Nightscout on AWS. 
 
 AWS is, in our opinion, a good public cloud option because it's relatively reliable and well understood. Also, the configurations that form this project include sane defaults that should minimize security risks. Finally, because all the code used to run Nightscout on AWS is public, it makes it easier to audit, modify and update over time. 
 
