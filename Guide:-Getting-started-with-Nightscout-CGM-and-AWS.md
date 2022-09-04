@@ -29,7 +29,7 @@ It might seem daunting at first, but there really are just a few pieces of the p
 
 The guide is designed to be followed step by step, but here are the links you're going to need all in once place:
 - [GitHub sign-up](https://github.com/signup)
-- [Nightscout as Code Project (Repository)](https://github.com/pkolyvas/nightscout-as-code)
+- [Nightscout as Code for AWS project (Repository)](https://github.com/pkolyvas/nightscout-as-code)
 - [AWS sign-up](https://portal.aws.amazon.com/billing/signup#/start/email)
 - [AWS console login](console.aws.amazon.com)
 - Terraform Cloud sign-up
@@ -73,7 +73,7 @@ We're going to use GitHub to store your copy of the project. So let's do it.
 
 Once you have your shiny new GitHub account, and you're logged in, you can move on to step 2. 
 
-## Step 2: Fork the Nightscout-as-Code project
+## Step 2: Fork the Nightscout-as-Code for AWS project
 
 Forking is where you make a copy of the code you're going to run. Unlike a simple "copy" however, a fork retains a link to the original project, making it easier for you to keep your personal copy up to date. We'll save that for another guide, however. 
 
@@ -148,11 +148,17 @@ Alright, let's get to work.
 #### Step 6.5 - Click on "Add users"
 #### Step 6.6 - Give your new user a name & select Access key
 #### Step 6.7 - Attach existing policies directly
+[todo]
+Attach the following policies:
+
 - AmazonEC2FullAccess
 - AmazonRoute53FullAccess
 - AmazonVPCFullAccess
+
+Click next a bunch of times... ;) 
 #### Step 6.7 - Copy and store your new Access Key ID and Secret Access Key
-- 
+
+[Todo, important]
 
 ## Step 6: Sign up for Terraform Cloud
 
@@ -180,13 +186,27 @@ Now it's time to [sign up for a free Terraform Cloud account](https://app.terraf
 - Click on "Version control workflow"
 - Select "Github.com" from the GitHub drop-down button
 - Connect to you GitHub account to your Terraform Cloud account
-- Select the Nightscout-as-Code repository you forked (copied) in Step 2 
-- 
-
+- Select the Nightscout-as-Code-AWS repository you forked (copied) in Step 2 
+- Click Create Workspace and fill in the required values
+    - Your domain (from Step 4)
+    - Give nightscout a password (`nightscout_api_key`). Save it in your password manager. This will be your Nightscout login password.
+    - Enable the nightscout features you want. Some features require additional `variables`. See this guide for more info: [todo].
+    - Click `Save variables` when you're done entering the required information.
+- Click `Start new plan`
+- Click `Start run` (you don't need to give it a reason ;) 
 
 #### Step 7.4 - Deploy Nightscout
 
+Terraform will run and plan your deployment. It will take less than a minute to complete the planning process. Basically it's a final check to make sure everything is ok. If you've followed every step above, you should see the word "Planning" in blue, turn into a the word "Planned" in orange.
+
+- Scroll down to the bottom of the page and click `Confirm & Apply`. 
+- Terraform is going to ask you for a comment, you can just click "Confirm Plan" and ignore it. 
+- Terraform will deploy Nightscout into your own Virtual Private Cloud in AWS! After about 10 minutes or so, you should see "Applied" in green near the top of the page.
+- Your copy of Nightscout will be accessible at the domain you created in Step 4 within a few minutes of Terraform completing its work.
+
 ## Step 8 - Log into Nightscouut
+
+Visit your domain and start using Nightscout!
 
 ## What's next?
 
