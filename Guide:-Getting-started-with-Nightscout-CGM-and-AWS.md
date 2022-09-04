@@ -137,7 +137,7 @@ Ok. So this is where the rubber starts to meet the road. These two strings of te
 
 Not to flog a dead horse...
 
-Oh wait, that's exactly what we need to do. Because before we retrieve your AWS keys, you need to understand that the root keys allow you to do **ANYTHING** on AWS and so, if they're compromised (acquired by someone else), you could be the recipient of a massive bill. Look, we don't mean to scare you, but no one wants a terrifying AWS bill. 
+Oh wait, that's exactly what we need to do. Because before we retrieve your AWS keys, it's emprtant to emphasize that these are like you bank credentials. They should be kept safe. If they're compromised (acquired by someone else), you could be the recipient of a massive bill. Why? Because these keys allow you to use services in AWS. AWS is self-serve, meaning you can use as much as you can afford (more or less). 
 
 Part of the insistence here that you need to be careful is that this whole project should be about peace of mind. Nightscout is about peace of mind, and running it shouldn't add any stress to your lives, at least as little as possible. So all of this just to say that you need to keep these "passwords" safe. If you haven't taken the nudge to get a password manager from earlier on in this guide, consider this a second poke.
 
@@ -159,7 +159,7 @@ Attach the following policies:
 - AmazonRoute53FullAccess
 - AmazonVPCFullAccess
 
-Click next a bunch of times... ;) 
+[Todo] Click next a bunch of times... ;) 
 #### Step 6.7 - Copy and store your new Access Key ID and Secret Access Key
 
 [Todo, important]
@@ -185,13 +185,13 @@ Now it's time to [sign up for a free Terraform Cloud account](https://app.terraf
     - Click `Save variable set`
 
 #### Step 7.3 - Create your Nightscout workspace
-- Click on "Workspaces"
-- Click on "New workspace"
-- Click on "Version control workflow"
+- Click on `Workspaces`
+- Click on `New workspace`
+- Click on `Version control workflow`
 - Select "Github.com" from the GitHub drop-down button
 - Connect to you GitHub account to your Terraform Cloud account
 - Select the Nightscout-as-Code-AWS repository you forked (copied) in Step 2 
-- Click Create Workspace and fill in the required values
+- Click `Create Workspace` and fill in the required values
     - Your domain (from Step 4)
     - Give nightscout a password (`nightscout_api_key`). Save it in your password manager. This will be your Nightscout login password.
     - Enable the nightscout features you want. Some features require additional `variables`. See this guide for more info: [todo].
