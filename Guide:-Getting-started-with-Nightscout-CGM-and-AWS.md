@@ -99,6 +99,10 @@ AWS is the [public cloud](https://en.wikipedia.org/wiki/Cloud_computing#Public_c
 
 AWS isn't free, so you're going to need a credit card, a phone number and more. If this is giving you pause, have a look at the [F.A.Q.](./faq) for what it might cost and more. 
 
+#### Secure your AWS account with Multi-Factor Authentication (Optional, strongly recommend)
+
+[Words to support the title]
+
 ## Step 4: Register a domain name with AWS   
 `Route 53` is the AWS domain management service. We're going to use it to register a domain. It will cost between $10-$50 year depending on which domain you pick. Amazon (AWS) offers `.link` domains for about $5 a year. 
 
@@ -132,7 +136,9 @@ Part of the insistence here that you need to be careful is that this whole proje
 Alright, let's get to the actual work.
 
 - Log into the AWS Console.
-- Click on []
+- Click on your account name in the top right
+
+- 
 
 ## Step 6: Sign up for Terraform Cloud
 
